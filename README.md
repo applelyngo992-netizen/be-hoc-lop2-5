@@ -1,3 +1,4 @@
-# Bé Học Lớp 2
+# Bé Học Lớp 2 - Bản có hình sách
 
-App học Toán và Tiếng Việt lớp 2 (Kết nối tri thức, tập một). Chỉ cần file index.html.
+Nhánh này là bản khác (file index.html khoảng 22 MB, có hình minh họa chèn sẵn).
+Bản chính nằm ở nhánh main.
